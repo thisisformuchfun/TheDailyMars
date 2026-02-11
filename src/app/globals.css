@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-mars-bg: #0F0A07;
+  --color-mars-surface: #1A120D;
+  --color-mars-card: #241A13;
+  --color-mars-red: #E8572A;
+  --color-mars-gold: #F4A261;
+  --color-mars-dust: #F5E6D3;
+  --color-mars-muted: #A89282;
+  --color-mars-border: #3D2E23;
+  --color-mars-red-hover: #FF6B3D;
+
+  --font-headline: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", "Cascadia Code", monospace;
+}
+
+body {
+  background: var(--color-mars-bg);
+  color: var(--color-mars-dust);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+::selection {
+  background: var(--color-mars-red);
+  color: var(--color-mars-dust);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-mars-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-mars-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-mars-muted);
+}
